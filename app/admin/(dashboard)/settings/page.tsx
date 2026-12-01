@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import { Save, Check, AlertCircle, Loader2 } from 'lucide-react';
 import { SiteSettings } from '@/types';
-import ImageUploader from '@/components/admin/ImageUploader';
 
 export default function AdminSettingsPage() {
   const [settings, setSettings] = useState<SiteSettings | null>(null);
@@ -134,13 +133,6 @@ export default function AdminSettingsPage() {
               />
             </div>
           </div>
-
-          <ImageUploader
-            value={settings.logo_url}
-            onChange={(url) => setSettings({ ...settings, logo_url: url })}
-            label="Custom Brand Logo (Optional)"
-            folder="branding"
-          />
         </div>
 
         {/* Direct Contact Numbers */}
